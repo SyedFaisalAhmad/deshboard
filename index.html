@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Dashboard | Exact Responsive</title>
+    <link rel="stylesheet" href="STYLE.CSS">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect y='20' width='100' height='15' fill='%2300f2ff'/><rect y='45' width='70' height='15' fill='%2300f2ff'/><rect y='70' width='100' height='15' fill='%2300f2ff'/></svg>">
+
+</head>
+<body>
+
+<canvas id="dragonCanvas"></canvas>
+
+<div class="container">
+    <aside class="sidebar">
+        <div class="logo">〓 Dashboard</div>
+        <div class="nav-item active">Dashboard <span>▼</span></div>
+        <div class="nav-item">Chart <span>▼</span></div>
+        <div class="nav-item">Apps <span>▼</span></div>
+        <div class="nav-item">Forum <span>▼</span></div>
+        <div class="nav-item">Email <span>▼</span></div>
+        <div class="nav-item">Setting <span>▼</span></div>
+        
+        <div class="nav-label">PROJECTS</div>
+        <div class="nav-item">Option</div>
+        <div class="nav-item">Case</div>
+        <div class="nav-item">Local</div>
+    </aside>
+
+    <main class="main">
+        <header class="header">
+            <input type="text" class="search-bar" placeholder="SEARCH">
+            <div style="display:flex; gap:20px; align-items: center;">⚙️ ✉️ <span style="color:var(--cyan); cursor: pointer;">LOGIN 👤</span></div>
+        </header>
+
+        <p style="margin-bottom:20px; font-size:12px; animation: fadeIn 1s ease;">DASHBOARD / <span style="color:var(--text-dim)">HOME</span></p>
+
+        <div class="grid">
+            <div class="card circle-container">
+                <div class="card-title">DATA TEXT</div>
+                <div class="dashed-circle" style="--clr: var(--cyan);">1,544</div>
+                <p style="font-size:9px; color:var(--text-dim); text-align:center;">Real-time system analytics processing.</p>
+            </div>
+            
+            <div class="card circle-container">
+                <div class="card-title">USER TRAFFIC</div>
+                <div class="dashed-circle" style="--clr: var(--pink);">2,487</div>
+                <p style="font-size:9px; color:var(--text-dim); text-align:center;">Active sessions globally.</p>
+            </div>
+
+            <div class="card circle-container">
+                <div class="card-title">SERVER LOAD</div>
+                <div class="dashed-circle" style="--clr: var(--yellow);">1,544</div>
+                <p style="font-size:9px; color:var(--text-dim); text-align:center;">Core performance metrics.</p>
+            </div>
+
+            <div class="card wave-box">
+                <div class="card-title">NETWORK ACTIVITIES</div>
+                <svg class="wave-svg" viewBox="0 0 500 100" preserveAspectRatio="none">
+                    <path d="M0,80 Q50,20 100,50 T200,30 T300,70 T400,20 T500,50 L500,100 L0,100 Z">
+                        <animate attributeName="d" dur="5s" repeatCount="indefinite"
+                            values="M0,80 Q50,20 100,50 T200,30 T300,70 T400,20 T500,50 L500,100 L0,100 Z;
+                                    M0,80 Q50,50 100,30 T200,60 T300,40 T400,50 T500,30 L500,100 L0,100 Z;
+                                    M0,80 Q50,20 100,50 T200,30 T300,70 T400,20 T500,50 L500,100 L0,100 Z" />
+                    </path>
+                </svg>
+            </div>
+
+            <div class="card">
+                <div class="card-title">STORAGE CAPACITY</div>
+                <h2 style="color:var(--cyan); margin-bottom: 10px;">64%</h2>
+                <div class="segmented-bar">
+                    <div class="segment active" style="--clr:var(--cyan)"></div>
+                    <div class="segment active" style="--clr:var(--cyan)"></div>
+                    <div class="segment active" style="--clr:var(--cyan)"></div>
+                    <div class="segment" style="--clr:var(--cyan)"></div>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-title">RECENT LOGS</div>
+                <p style="font-size:11px; line-height:1.6; color:var(--text-dim)">
+                    System initialized. No errors detected in sector 7G. 
+                    Encryption protocol active.
+                </p>
+            </div>
+
+            <div class="card cal">
+                <div class="card-title">CALENDAR</div>
+                <div style="color: var(--yellow); margin-bottom: 10px; font-size: 14px;">◀ Jan 2026 ▶</div>
+                <div class="cal-grid">
+                    <span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+                    <span>1</span><span>2</span><span>3</span><span style="color:var(--pink); font-weight: bold;">4</span><span>5</span><span>6</span><span>7</span>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-title">DATA NODES</div>
+                <div style="display:flex; justify-content:space-between; align-items: center;">
+                    <div class="dashed-circle" style="--clr:var(--cyan); width:45px; height:45px; font-size:10px;">40</div>
+                    <div class="dashed-circle" style="--clr:var(--pink); width:45px; height:45px; font-size:10px;">75</div>
+                    <div class="dashed-circle" style="--clr:var(--green); width:45px; height:45px; font-size:10px;">20</div>
+                </div>
+            </div>
+        </div>
+    </main>
+</div>
+
+<script src="java.js"></script>
+</body>
+</html>
